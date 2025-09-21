@@ -1,0 +1,45 @@
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+
+/* Override Ant Design default header margin to make it flush */
+.ant-layout-header {
+  padding: 0 20px !important;
+  height: 64px !important;
+  line-height: 64px !important;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+  position: fixed;
+  width: 100%;
+  z-index: 1000;
+  top: 0;
+}
+
+.ant-menu-horizontal > .ant-menu-item-selected::after,
+.ant-menu-horizontal > .ant-menu-item-active::after {
+  border-bottom-color: #1890ff !important; /* Ant Design primary color */
+}
+
+.ant-card-meta-description {
+  font-size: 16px;
+  font-weight: bold;
+  color: #1890ff; /* Primary color for price */
+}
+
+.ant-card-actions button {
+  border: none !important;
+  box-shadow: none !important;
+}
+
+.ant-card-actions button span {
+  margin-left: 8px; /* Space between icon and text */
+}
